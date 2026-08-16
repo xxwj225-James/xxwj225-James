@@ -20,7 +20,7 @@ full-process project management — self-hosted, privacy by design.
 
 ---
 
-**💝 Support my work** — afdian.com/a/jameswu
+**💝 Support my work** — (https://afdian.com/a/jameswu)
 
 **Focus:** AI Agent · AI Project Management · AI Productivity Tools
 
