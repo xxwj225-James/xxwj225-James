@@ -1,17 +1,17 @@
 ### Hi there 👋 I'm James
 
-Independent developer building AI-powered productivity tools that keep your data local.
+Independent developer building AI-native tools for individuals and teams.
 
 ---
 
-**🚀 TomiLite** — *AI-powered personal productivity, 100% local-first*
+**🚀 TomiLite** — *Personal AI Workspace, 100% local-first*
 
 Chat with an AI agent that manages your tasks, notes, emails, and daily reports.
 Multi-session chat, task board, AI email triage, MCP server & client, 4 themes, i18n.
 
 → github.com/xxwj225-James/tomilite
 
-**🌐 TomiHub for Teams** — *the team edition of TomiLite*
+**🌐 TomiHub for Teams** — *AI Project Intelligence*
 
 For R&D organizations: MCP protocol, RBAC permissions, LLM compute routing,
 full-process project management — self-hosted, privacy by design.
